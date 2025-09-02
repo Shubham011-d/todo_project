@@ -1,0 +1,10 @@
+# Ignore OS / system files
+AppData/
+*.log
+*.tmp
+*.pyc
+__pycache__/
+
+# Ignore virtual environment folder
+.venv/
+env/
